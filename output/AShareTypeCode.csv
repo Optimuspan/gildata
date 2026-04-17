@@ -1,0 +1,8 @@
+﻿序号,字段中文名,参数类型,聚源中文表名,聚源英文表名,聚源中文字段名,聚源英文字段名,常量,备注
+1,对象ID,VARCHAR2,类型编码表,AShareTypeCode,对象ID,OBJECT_ID,,
+2,类型名称,VARCHAR2,类型编码表,AShareTypeCode,类型名称,S_TYPNAME,,
+3,类型代码,VARCHAR2,类型编码表,AShareTypeCode,类型代码,S_TYPCODE,,
+4,原始类型代码,VARCHAR2,类型编码表,AShareTypeCode,原始类型代码,S_ORIGIN_TYPCODE,,
+5,分类,VARCHAR2,类型编码表,AShareTypeCode,分类维度,S_CLASSIFICATION,,
+6,,DATE,类型编码表,AShareTypeCode,,,,
+7,,VARCHAR2,类型编码表,AShareTypeCode,,,,

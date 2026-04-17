@@ -1,0 +1,5 @@
+﻿__pycache__/
+*.pyc
+tmp_juyuan_result.json
+tmp_juyuan_result.txt
+~$*.xlsx
